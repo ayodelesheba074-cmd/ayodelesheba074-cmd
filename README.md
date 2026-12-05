@@ -1,16 +1,17 @@
-## Hi there 👋
+# Ayodele Sheba | Cybersecurity Portfolio
 
-<!--
-**ayodelesheba074-cmd/ayodelesheba074-cmd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Cybersecurity student at **Houston Christian University (HCU)** focused on **Security Operations (SOC), Cloud Architecture, and Network Defense**. I build, harden, and document hands-on security labs, containerized infrastructures, and Python automation tools.
 
-Here are some ideas to get you started:
+* **Focus Areas:** Cloud Security & Architecture, Network Traffic Analysis, Incident Response, Automation
+* **Tools & Tech:** Docker, Linux, Python, Nextcloud, Wireshark/Scapy, Bash, IAM/RBAC
+* **Competitions & Cert Prep:** National Cyber League (NCL), CompTIA Security+ / CySA+ Track
+* **Connect:** [LinkedIn]([Your LinkedIn URL]) | [Email](mailto:[your.email@example.com])
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## Featured Security Projects
+
+| Project | Domain | Key Technologies |
+| :--- | :--- | :--- |
+| **[Containerized Private Cloud & Disaster Recovery](https://github.com/ayodelesheba074-cmd/private-cloud-disaster-recovery)** | Cloud Security & Infrastructure | Docker Compose, Nextcloud, Bash, RBAC, Host Firewall |
+| **[Basic Network Sniffer](https://github.com/ayodelesheba074-cmd/BASIC-NETWORK-SNIFFER)** | Network Security & Monitoring | Python, Packet Capture, Protocol Analysis |
