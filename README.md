@@ -5,7 +5,7 @@ Cybersecurity student at **Houston Christian University (HCU)** focused on **Sec
 * **Focus Areas:** Cloud Security & Architecture, Network Traffic Analysis, Incident Response, Automation
 * **Tools & Tech:** Docker, Linux, Python, Nextcloud, Wireshark/Scapy, Bash, IAM/RBAC
 * **Competitions & Cert Prep:** National Cyber League (NCL), CompTIA Security+ / CySA+ Track
-* **Connect:** [Email](mailto:ayodelesheba074@gmail.com)
+* **Connect:** [LinkedIn](https://www.linkedin.com/in/ayodelesheba) | [Email](mailto:ayodelesheba074@gmail.com)
 
 ---
 
