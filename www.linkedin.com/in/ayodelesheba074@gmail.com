@@ -5,7 +5,7 @@ Cybersecurity student at **Houston Christian University (HCU)** focused on **Sec
 * **Focus Areas:** Cloud Security & Architecture, Network Traffic Analysis, Incident Response, Automation
 * **Tools & Tech:** Docker, Linux, Python, Nextcloud, Wireshark/Scapy, Bash, IAM/RBAC
 * **Competitions & Cert Prep:** National Cyber League (NCL), CompTIA Security+ / CySA+ Track
-* **Connect:** [LinkedIn]([Your LinkedIn URL]) | [Email](mailto:[your.email@example.com])
+* **Connect:** [LinkedIn]([Your LinkedIn URL]) | [Email](mailto:[@gmail.com])
 
 ---
 
