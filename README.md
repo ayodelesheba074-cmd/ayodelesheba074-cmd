@@ -15,3 +15,12 @@ Cybersecurity student at **Houston Christian University (HCU)** focused on **Sec
 | :--- | :--- | :--- |
 | **[Containerized Private Cloud & Disaster Recovery](https://github.com/ayodelesheba074-cmd/private-cloud-disaster-recovery)** | Cloud Security & Infrastructure | Docker Compose, Nextcloud, Bash, RBAC, Host Firewall |
 | **[Basic Network Sniffer](https://github.com/ayodelesheba074-cmd/BASIC-NETWORK-SNIFFER)** | Network Security & Monitoring | Python, Packet Capture, Protocol Analysis |
+
+---
+
+## Active Homelabs (In Progress)
+
+| Homelab | Objective | Planned Stack |
+| :--- | :--- | :--- |
+| **Wazuh SIEM & Incident Response Lab** | Endpoint log ingestion, brute-force detection, and MITRE ATT&CK triage | Wazuh, Docker, Linux/Windows VMs, Sysmon |
+| **Vulnerability Assessment & Hardening Lab** | Network/web scanning, CVSS risk prioritization, and scripted remediation | Nmap, OWASP ZAP, Metasploitable, Bash |
